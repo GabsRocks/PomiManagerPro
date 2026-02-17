@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pomi Manager Pro by Malas Influencias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #0B1020;
+            --bg-matte: #151B2B;
+            --violet-glow: rgba(91, 46, 255, 0.12);
+            --magenta-glow: rgba(192, 38, 211, 0.1);
+            --blue-glow: rgba(37, 99, 235, 0.12);
+        }
+        
+        * {
+            -webkit-tap-highlight-color: transparent;
+            box-sizing: border-box;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-deep);
+            color: #f1f5f9;
+            margin: 0;
+            padding: 0;
+            height: 100dvh;
+            width: 100vw;
+            overflow: hidden;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .glass {
+            background: rgba(21, 27, 43, 0.75);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .bg-glow {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: var(--bg-deep);
+            pointer-events: none;
+        }
+
+        .glow-1 {
+            position: absolute;
+            top: -15%;
+            left: -10%;
+            width: 70%;
+            height: 70%;
+            background: radial-gradient(circle, var(--violet-glow) 0%, transparent 75%);
+            filter: blur(100px);
+        }
+
+        .glow-2 {
+            position: absolute;
+            bottom: -15%;
+            right: -10%;
+            width: 60%;
+            height: 60%;
+            background: radial-gradient(circle, var(--magenta-glow) 0%, transparent 75%);
+            filter: blur(100px);
+        }
+
+        .glow-3 {
+            position: absolute;
+            top: 25%;
+            right: 5%;
+            width: 50%;
+            height: 50%;
+            background: radial-gradient(circle, var(--blue-glow) 0%, transparent 70%);
+            filter: blur(80px);
+        }
+
+        /* Custom Scrollbar Thin & Elegant */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .scroll-container {
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+        }
+
+        input, select, textarea {
+            background-color: rgba(255, 255, 255, 0.02) !important;
+            border: 1px solid rgba(255, 255, 255, 0.06) !important;
+            color: #f1f5f9 !important;
+            font-size: 0.875rem !important; /* 14px base for inputs */
+        }
+
+        /* Typography sizing classes for consistent UI windows */
+        .ui-label { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25em; color: #64748b; }
+        .ui-header { font-size: 1.875rem; font-weight: 900; letter-spacing: -0.04em; }
+        .ui-subheader { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div class="bg-glow">
+        <div class="glow-1"></div>
+        <div class="glow-2"></div>
+        <div class="glow-3"></div>
+    </div>
+    <div id="root"></div>
+</body>
+</html>
