@@ -1,6 +1,6 @@
 {
   "name": "POMI MANAGER PRO",
-  "description": "Executive Digital Agency & Management Orchestrator for high-performance artistic governance.",
+  "description": "Executive Digital Agency & Management.",
   "requestFramePermissions": [
     "microphone",
     "camera"
