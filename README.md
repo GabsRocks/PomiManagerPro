@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Pomi Manager Pro
 
-# Run and deploy your AI Studio app
+Aplicación web para gestionar artistas y bandas independientes desde el navegador o la tableta.
 
-This contains everything you need to run your app locally.
+## Usarla en línea
 
-View your app in AI Studio: https://ai.studio/apps/drive/1mOQMPRP0KXS_XbtrdZsmk-p1SnHXj_jB
+GitHub Pages:
 
-## Run Locally
+https://gabsrocks.github.io/PomiManagerPro/
 
-**Prerequisites:**  Node.js
+## Qué incluye
 
+- Panel con indicadores del roster.
+- Roster editable de artistas.
+- Agenda de shows, reuniones, legal y marketing.
+- Simulador financiero de gira con fee mínimo, utilidad, comisión y ROI.
+- Revisión legal básica por señales de alerta.
+- Plan de marketing de 14 días.
+- Análisis del roster y resumen estratégico copiable.
+- Perfil de agencia editable.
+- Exportación e importación de respaldo JSON.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Cómo funciona
+
+La versión publicada es un solo `index.html`, sin instalación, sin Node.js y sin clave de API. Los datos se guardan en el almacenamiento local del navegador del dispositivo. No se suben a GitHub.
+
+Exporta una copia JSON desde la pestaña **Datos** antes de cambiar de dispositivo o borrar datos del navegador.
+
+No pegues contraseñas, tokens ni contratos completos con datos sensibles en la aplicación.
+
+## Código original
+
+El código React + Vite + TypeScript generado en Google AI Studio se conserva en el repositorio como referencia. La entrada publicada en GitHub Pages es la versión de un solo archivo, pensada para abrir directo en navegador y tableta.
+
+## Autora
+
+Gabriela Rosales — Gabs / Pomi / Pomodoro / Rocksales.
