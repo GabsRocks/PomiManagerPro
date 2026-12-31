@@ -16,6 +16,7 @@ https://gabsrocks.github.io/PomiManagerPro/
 - Simulador financiero de gira con fee mínimo, utilidad, comisión y ROI.
 - Revisión legal básica por señales de alerta.
 - Plan de marketing de 14 días.
+- Buscador global de festivales y convocatorias en Marketing: búsqueda en vivo en Google, Bing y DuckDuckGo, directorio de sitios oficiales (convocatorias públicas, festivales privados/showcases, plataformas y becas de movilidad) y guardado en Agenda.
 - Análisis del roster y resumen estratégico copiable.
 - Perfil de agencia editable.
 - Exportación e importación de respaldo JSON.
