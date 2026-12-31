@@ -1,3 +1,7 @@
+# ⭐ EMPIEZA AQUÍ: abre la página en https://gabsrocks.github.io/PomiManagerPro/
+
+> **👉 [Pomi Manager Pro — página funcionando](https://gabsrocks.github.io/PomiManagerPro/)** · el archivo de la app es [index.html](index.html) · guía rápida: [00-EMPIEZA-AQUI.md](00-EMPIEZA-AQUI.md)
+
 # Pomi Manager Pro
 
 Aplicación web para gestionar artistas y bandas independientes desde el navegador o la tableta.
